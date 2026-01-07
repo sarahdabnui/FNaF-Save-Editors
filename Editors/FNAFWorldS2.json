@@ -1,0 +1,1969 @@
+{
+    "name" : "FNAF World Save 2",
+    "link" : "https://gamejolt.com/games/fnaf-world/124921",
+    "version" : "1.24",
+    "author" : "@Sarahdabnui",
+    "filepath" : "[MMF]\\fnafw2",
+    "defaultsavegroup" : "fnafw",
+    "values" :
+    [
+       {
+          "name" : "Talked to Starting Fredbear",
+          "type" : "checkbox",
+          "description" : "Whether or not you have talked to the starting fredbear. (The one after hitting continue in the party selection screen for the first time.)",
+          "savename" : "started",
+	  "offval" : "0",
+          "onval" : "1"
+        },
+        {
+          "name" : "Game Mode",
+          "type" : "valueslider",
+          "description" : "Which game mode the save is in. (1 for adventure, 2 for fixed party.)",
+          "savename" : "mode",
+	  "minimum" : "1",
+	  "maximum" : "2"
+        },
+        {
+          "name" : "Difficulty",
+          "type" : "editbox",
+          "description" : "How difficult the game is. (1 for normal, anything above 1 for hard.",
+          "savename" : "diff"
+        },
+        {
+          "name" : "Tokens",
+          "type" : "editbox",
+          "description" : "How many tokens you have.",
+          "savename" : "tokens"
+        },
+        {
+          "name" : "X Position",
+          "type" : "editbox",
+          "description" : "Where your located on the x axis.",
+          "savename" : "x"
+        },
+        {
+          "name" : "Y Position",
+          "type" : "editbox",
+          "description" : "Where your located on the y axis.",
+          "savename" : "y"
+        },
+        {
+          "name" : "Area Difficulty",
+          "type" : "editbox",
+          "description" : "The difficulty of the area your in. (0 is Fazbear Hills, 2 is Choppys, 5 is Dusting, 8 is Lilygear, 11 is Mysterious Mine, 14 is Blacktomb, 17 is Deep-metal Mine, 20 is Pinwheel, 23 is Glitchworld, 26 is Pinwheel Funhouse, 50 is Geist Lair.)",
+          "savename" : "area"
+        },
+        {
+          "name" : "Seconds",
+          "type" : "editbox",
+          "description" : "How many seconds you've played for.",
+          "savename" : "seconds"
+        },
+        {
+          "name" : "Minutes",
+          "type" : "editbox",
+          "description" : "How many minutes you've played for.",
+          "savename" : "min"
+        },
+        {
+          "name" : "Hours",
+          "type" : "editbox",
+          "description" : "How many hours you've played for.",
+          "savename" : "hour"
+        },
+        {
+          "name" : "Locked Party",
+          "type" : "checkbox",
+          "description" : "Whether or not the Party Selection is locked (Fixed Party).",
+          "savename" : "locked",
+	  "offval" : "0",
+          "onval" : "1"
+        },
+        {
+          "name" : "Has Key",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the key.",
+          "savename" : "key",
+	  "offval" : "0",
+          "onval" : "1"
+        },
+        {
+          "name" : "Has Fished",
+          "type" : "checkbox",
+          "description" : "Whether or not deedee is gone.",
+          "savename" : "fish",
+	  "offval" : "0",
+          "onval" : "1"
+        },
+        {
+          "name" : "Pearl",
+          "type" : "editbox",
+          "description" : "How many times the pearl has been caught.",
+          "savename" : "pearl"
+        },
+        {
+          "name" : "Halloween Backstage Portal",
+          "type" : "checkbox",
+          "description" : "Whether or not the update 2 portal is unlocked.",
+          "savename" : "portal",
+	  "offval" : "0",
+          "onval" : "1"
+        },
+        {
+          "name" : "Encountered Animdude",
+          "type" : "checkbox",
+          "description" : "Whether or not you've encountered Animdude.",
+          "savename" : "last",
+	  "offval" : "0",
+          "onval" : "1"
+        },
+        {
+          "name" : "Fredbear Pos & Dialogue",
+          "type" : "valueslider",
+          "description" : "Where Fredbear is placed and what dialogue he does. (The fredbear that opens the halloween backstage is from the endings in the save file!)",
+          "savename" : "cine",
+	  "minimum" : "1",
+	  "maximum" : "8"
+        },
+        {
+          "name" : "Clock Pos",
+          "type" : "valueslider",
+          "description" : "Where the clock is located.",
+          "savename" : "find",
+	  "minimum" : "0",
+	  "maximum" : "5",
+	  "group" : "Clock Ending"
+        },
+        {
+          "name" : "Clock 1",
+          "type" : "checkbox",
+          "description" : "Whether or not you have clock 1.",
+          "savename" : "g1",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Clock Ending"
+        },
+        {
+          "name" : "Clock 2",
+          "type" : "checkbox",
+          "description" : "Whether or not you have clock 2.",
+          "savename" : "g2",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Clock Ending"
+        },
+        {
+          "name" : "Clock 3",
+          "type" : "checkbox",
+          "description" : "Whether or not you have clock 3.",
+          "savename" : "g3",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Clock Ending"
+        },
+        {
+          "name" : "Clock 4",
+          "type" : "checkbox",
+          "description" : "Whether or not you have clock 4.",
+          "savename" : "g4",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Clock Ending"
+        },
+        {
+          "name" : "Clock 5",
+          "type" : "checkbox",
+          "description" : "Whether or not you have clock 5.",
+          "savename" : "g5",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Clock Ending"
+        },
+        {
+          "name" : "Defeated Security",
+          "type" : "checkbox",
+          "description" : "Whether or not you have defeated Security.",
+          "savename" : "beatgame1",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Endings"
+        },
+        {
+          "name" : "Defeated Animdude",
+          "type" : "checkbox",
+          "description" : "Whether or not you have defeated Animdude.",
+          "savename" : "beatgame2",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Endings"
+        },
+        {
+          "name" : "Defeated Chippers Revenge",
+          "type" : "checkbox",
+          "description" : "Whether or not you have defeated Chippers Revenge.",
+          "savename" : "beatgame3",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Endings"
+        },
+        {
+          "name" : "Defeated Chicas Magic Rainbow",
+          "type" : "checkbox",
+          "description" : "Whether or not you have defeated Chicas Magic Rainbow.",
+          "savename" : "beatgame7",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Endings"
+        },
+        {
+          "name" : "In End Cutscene",
+          "type" : "checkbox",
+          "description" : "Whether or not your in the end cutscene.",
+          "savename" : "showend",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Endings"
+        },
+        {
+          "name" : "Armor Strength",
+          "type" : "editbox",
+          "description" : "Current Armor Strength (0 for default, 1 for reinforced, 2 for steel, 10 for titanium.)",
+          "savename" : "armor",
+          "group" : "Armor"
+        },
+        {
+          "name" : "Armor (Reinforced)",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the reinforced armor.",
+          "savename" : "ar1",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Armor"
+        },
+        {
+          "name" : "Armor (Steel)",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the steel armor.",
+          "savename" : "ar2",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Armor"
+        },
+        {
+          "name" : "Armor (Titanium)",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the titanium armor.",
+          "savename" : "ar3",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Armor"
+        },
+        {
+          "name" : "Warps Unlocked (Choppys)",
+          "type" : "checkbox",
+          "description" : "Whether or not Choppys Woods is unlocked.",
+          "savename" : "sw1",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Warps"
+        },
+        {
+          "name" : "Warps Unlocked (Dusting)",
+          "type" : "checkbox",
+          "description" : "Whether or not Dusting Fields is unlocked.",
+          "savename" : "w3",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Warps"
+        },
+        {
+          "name" : "Warps Unlocked (Lilygear)",
+          "type" : "checkbox",
+          "description" : "Whether or not Lilygear Lake is unlocked.",
+          "savename" : "sw2",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Warps"
+        },
+        {
+          "name" : "Warps Unlocked (Blacktomb)",
+          "type" : "checkbox",
+          "description" : "Whether or not Blacktomb Yard is unlocked.",
+          "savename" : "sw3",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Warps"
+        },
+        {
+          "name" : "Warps Unlocked (Pinwheel)",
+          "type" : "checkbox",
+          "description" : "Whether or not Pinwheel Circus is unlocked.",
+          "savename" : "sw4",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Warps"
+        },
+        {
+          "name" : "Gates Opened (Fazbear Hills)",
+          "type" : "checkbox",
+          "description" : "Whether or not Fazbear Hills Gate is unlocked.",
+          "savename" : "sw7",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Gates"
+        },
+        {
+          "name" : "Gates Opened (Dusting)",
+          "type" : "checkbox",
+          "description" : "Whether or not Dusting Fields Gate is unlocked.",
+          "savename" : "sw6",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Gates"
+        },
+        {
+          "name" : "Gates Opened (Lilygear)",
+          "type" : "checkbox",
+          "description" : "Whether or not Lilygear Lakes Gate is unlocked.",
+          "savename" : "sw8",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Gates"
+        },
+        {
+          "name" : "Gates Opened (Blacktomb)",
+          "type" : "checkbox",
+          "description" : "Whether or not Blacktomb Yards Gate is unlocked.",
+          "savename" : "sw9",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Gates"
+        },
+        {
+          "name" : "Has Freddy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Freddy.",
+          "savename" : "1have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Bonnie",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Bonnie.",
+          "savename" : "2have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Chica",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Chica.",
+          "savename" : "3have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Foxy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Foxy.",
+          "savename" : "4have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Toy Bonnie",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Toy Bonnie.",
+          "savename" : "5have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Toy Chica",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Toy Chica.",
+          "savename" : "6have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Toy Freddy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Toy Freddy.",
+          "savename" : "7have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Mangle",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Mangle.",
+          "savename" : "8have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Balloon Boy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Balloon Boy.",
+          "savename" : "9have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has JJ",
+          "type" : "checkbox",
+          "description" : "Whether or not you have JJ.",
+          "savename" : "10have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Phantom Freddy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Phantom Freddy.",
+          "savename" : "11have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Phantom Chica",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Phantom Chica.",
+          "savename" : "12have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Phantom BB",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Phantom BB.",
+          "savename" : "13have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Phantom Foxy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Phantom Foxy.",
+          "savename" : "14have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Phantom Mangle",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Phantom Mangle.",
+          "savename" : "15have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Withered Bonnie",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Withered Bonnie.",
+          "savename" : "16have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Withered Chica",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Withered Chica.",
+          "savename" : "17have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Withered Freddy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Withered Freddy.",
+          "savename" : "18have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Withered Foxy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Withered Foxy.",
+          "savename" : "19have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Shadow Freddy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Shadow Freddy.",
+          "savename" : "20have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Marionette",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Marionette.",
+          "savename" : "21have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Phantom Marionette",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Phantom Marionette.",
+          "savename" : "22have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Golden Freddy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Golden Freddy.",
+          "savename" : "23have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Paperpals",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Paperpals.",
+          "savename" : "24have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Nightmare Freddy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Nightmare Freddy.",
+          "savename" : "25have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Nightmare Bonnie",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Nightmare Bonnie.",
+          "savename" : "26have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Nightmare Chica",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Nightmare Chica.",
+          "savename" : "27have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Nightmare Foxy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Nightmare Foxy.",
+          "savename" : "28have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Endo-01",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Endo-01.",
+          "savename" : "29have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Endo-02",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Endo-02.",
+          "savename" : "30have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Plushtrap",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Plushtrap.",
+          "savename" : "31have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Endoplush",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Endoplush.",
+          "savename" : "32have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Springtrap",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Springtrap.",
+          "savename" : "33have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has RXQ",
+          "type" : "checkbox",
+          "description" : "Whether or not you have RXQ.",
+          "savename" : "34have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Crying Child",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Crying Child.",
+          "savename" : "35have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Funtime Foxy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Funtime Foxy.",
+          "savename" : "36have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Nightmare Fredbear",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Nightmare Fredbear.",
+          "savename" : "37have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Nightmare",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Nightmare.",
+          "savename" : "38have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Fredbear",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Fredbear.",
+          "savename" : "39have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Spring Bonnie",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Spring Bonnie.",
+          "savename" : "40have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Jack-O-Bonnie",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Jack-O-Bonnie.",
+          "savename" : "41have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Jack-O-Chica",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Jack-O-Chica.",
+          "savename" : "42have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Animdude",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Animdude.",
+          "savename" : "43have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Mr. Chipper",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Mr. Chipper.",
+          "savename" : "44have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Nightmare BB",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Nightmare BB.",
+          "savename" : "45have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Nightmarionne",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Nightmarionne.",
+          "savename" : "46have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Coffee",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Coffee.",
+          "savename" : "47have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+        },
+        {
+          "name" : "Has Purpleguy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have Purpleguy.",
+          "savename" : "48have",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Has Characters"
+	},
+        {
+          "name" : "Freddys Level",
+          "type" : "editbox",
+          "description" : "How many levels Freddy has.",
+          "savename" : "1lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Bonnies Level",
+          "type" : "editbox",
+          "description" : "How many levels Bonnie has.",
+          "savename" : "2lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Chicas Level",
+          "type" : "editbox",
+          "description" : "How many levels Chica has.",
+          "savename" : "3lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Foxys Level",
+          "type" : "editbox",
+          "description" : "How many levels Foxy has.",
+          "savename" : "4lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Toy Bonnies Level",
+          "type" : "editbox",
+          "description" : "How many levels Toy Bonnie has.",
+          "savename" : "5lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Toy Chicas Level",
+          "type" : "editbox",
+          "description" : "How many levels Toy Chica has.",
+          "savename" : "6lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Toy Freddys Level",
+          "type" : "editbox",
+          "description" : "How many levels Toy Freddy has.",
+          "savename" : "7lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Mangles Level",
+          "type" : "editbox",
+          "description" : "How many levels Mangle has.",
+          "savename" : "8lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Balloon Boys Level",
+          "type" : "editbox",
+          "description" : "How many levels Balloon Boy has.",
+          "savename" : "9lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "JJs Level",
+          "type" : "editbox",
+          "description" : "How many levels JJ has.",
+          "savename" : "10lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Phantom Freddys Level",
+          "type" : "editbox",
+          "description" : "How many levels Phantom Freddy has.",
+          "savename" : "11lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Phantom Chicas Level",
+          "type" : "editbox",
+          "description" : "How many levels Phantom Chica has.",
+          "savename" : "12lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Phantom BBs Level",
+          "type" : "editbox",
+          "description" : "How many levels Phantom BB has.",
+          "savename" : "13lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Phantom Foxys Level",
+          "type" : "editbox",
+          "description" : "How many levels Phantom Foxy has.",
+          "savename" : "14lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Phantom Mangles Level",
+          "type" : "editbox",
+          "description" : "How many levels Phantom Mangle has.",
+          "savename" : "15lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Withered Bonnies Level",
+          "type" : "editbox",
+          "description" : "How many levels Withered Bonnie has.",
+          "savename" : "16lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Withered Chicas Level",
+          "type" : "editbox",
+          "description" : "How many levels Withered Chica has.",
+          "savename" : "17lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Withered Freddys Level",
+          "type" : "editbox",
+          "description" : "How many levels Withered Freddy has.",
+          "savename" : "18lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Withered Foxys Level",
+          "type" : "editbox",
+          "description" : "How many levels Withered Foxy has.",
+          "savename" : "19lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Shadow Freddys Level",
+          "type" : "editbox",
+          "description" : "How many levels Shadow Freddy has.",
+          "savename" : "20lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Marionettes Level",
+          "type" : "editbox",
+          "description" : "How many levels Marionette has.",
+          "savename" : "21lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Phantom Marionettes Level",
+          "type" : "editbox",
+          "description" : "How many levels Phantom Marionette has.",
+          "savename" : "22lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Golden Freddys Level",
+          "type" : "editbox",
+          "description" : "How many levels Golden Freddy has.",
+          "savename" : "23lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Paperpals' Level",
+          "type" : "editbox",
+          "description" : "How many levels Paperpals has.",
+          "savename" : "24lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Nightmare Freddys Level",
+          "type" : "editbox",
+          "description" : "How many levels Nightmare Freddy has.",
+          "savename" : "25lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Nightmare Bonnies Level",
+          "type" : "editbox",
+          "description" : "How many levels Nightmare Bonnie has.",
+          "savename" : "26lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Nightmare Chicas Level",
+          "type" : "editbox",
+          "description" : "How many levels Nightmare Chica has.",
+          "savename" : "27lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Nightmare Foxys Level",
+          "type" : "editbox",
+          "description" : "How many levels Nightmare Foxy has.",
+          "savename" : "28lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Endo-01s Level",
+          "type" : "editbox",
+          "description" : "How many levels Endo-01 has.",
+          "savename" : "29lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Endo-02s Level",
+          "type" : "editbox",
+          "description" : "How many levels Endo-02 has.",
+          "savename" : "30lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Plushtraps Level",
+          "type" : "editbox",
+          "description" : "How many levels Plushtrap has.",
+          "savename" : "31lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Endoplushs Level",
+          "type" : "editbox",
+          "description" : "How many levels Endoplush has.",
+          "savename" : "32lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Springtraps Level",
+          "type" : "editbox",
+          "description" : "How many levels Springtrap has.",
+          "savename" : "33lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "RXQs Level",
+          "type" : "editbox",
+          "description" : "How many levels RXQ has.",
+          "savename" : "34lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Crying Childs Level",
+          "type" : "editbox",
+          "description" : "How many levels Crying Child has.",
+          "savename" : "35lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Funtime Foxys Level",
+          "type" : "editbox",
+          "description" : "How many levels Funtime Foxy has.",
+          "savename" : "36lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Nightmare Fredbears Level",
+          "type" : "editbox",
+          "description" : "How many levels Nightmare Fredbear has.",
+          "savename" : "37lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Nightmares Level",
+          "type" : "editbox",
+          "description" : "How many levels Nightmare has.",
+          "savename" : "38lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Fredbears Level",
+          "type" : "editbox",
+          "description" : "How many levels Fredbear has.",
+          "savename" : "39lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Spring Bonnies Level",
+          "type" : "editbox",
+          "description" : "How many levels Spring Bonnie has.",
+          "savename" : "40lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Jack-O-Bonnies Level",
+          "type" : "editbox",
+          "description" : "How many levels Jack-O-Bonnie has.",
+          "savename" : "41lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Jack-O-Chicas Level",
+          "type" : "editbox",
+          "description" : "How many levels Jack-O-Chica has.",
+          "savename" : "42lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Animdudes Level",
+          "type" : "editbox",
+          "description" : "How many levels Animdude has.",
+          "savename" : "43lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Mr. Chippers Level",
+          "type" : "editbox",
+          "description" : "How many levels Mr. Chipper has.",
+          "savename" : "44lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Nightmare BBs Level",
+          "type" : "editbox",
+          "description" : "How many levels Nightmare BB has.",
+          "savename" : "45lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Nightmarionnes Level",
+          "type" : "editbox",
+          "description" : "How many levels Nightmarionne has.",
+          "savename" : "46lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Coffees Level",
+          "type" : "editbox",
+          "description" : "How many levels Coffee has.",
+          "savename" : "47lv",
+          "group" : "Character Levels"
+        },
+        {
+          "name" : "Purpleguys Level",
+          "type" : "editbox",
+          "description" : "How many levels Purpleguy has.",
+          "savename" : "48lv",
+          "group" : "Character Levels"
+	},
+        {
+          "name" : "Freddys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Freddy has.",
+          "savename" : "1next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Bonnies EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Bonnie has.",
+          "savename" : "2next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Chicas EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Chica has.",
+          "savename" : "3next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Foxys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Foxy has.",
+          "savename" : "4next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Toy Bonnies EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Toy Bonnie has.",
+          "savename" : "5next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Toy Chicas EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Toy Chica has.",
+          "savename" : "6next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Toy Freddys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Toy Freddy has.",
+          "savename" : "7next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Mangles EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Mangle has.",
+          "savename" : "8next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Balloon Boys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Balloon Boy has.",
+          "savename" : "9next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "JJs EXP",
+          "type" : "editbox",
+          "description" : "How much EXP JJ has.",
+          "savename" : "10next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Phantom Freddys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Phantom Freddy has.",
+          "savename" : "11next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Phantom Chicas EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Phantom Chica has.",
+          "savename" : "12next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Phantom BBs EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Phantom BB has.",
+          "savename" : "13next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Phantom Foxys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Phantom Foxy has.",
+          "savename" : "14next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Phantom Mangles EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Phantom Mangle has.",
+          "savename" : "15next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Withered Bonnies EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Withered Bonnie has.",
+          "savename" : "16next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Withered Chicas EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Withered Chica has.",
+          "savename" : "17next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Withered Freddys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Withered Freddy has.",
+          "savename" : "18next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Withered Foxys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Withered Foxy has.",
+          "savename" : "19next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Shadow Freddys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Shadow Freddy has.",
+          "savename" : "20next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Marionettes EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Marionette has.",
+          "savename" : "21next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Phantom Marionettes EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Phantom Marionette has.",
+          "savename" : "22next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Golden Freddys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Golden Freddy has.",
+          "savename" : "23next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Paperpals' EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Paperpals has.",
+          "savename" : "24next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Nightmare Freddys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Nightmare Freddy has.",
+          "savename" : "25next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Nightmare Bonnies EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Nightmare Bonnie has.",
+          "savename" : "26next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Nightmare Chicas EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Nightmare Chica has.",
+          "savename" : "27next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Nightmare Foxys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Nightmare Foxy has.",
+          "savename" : "28next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Endo-01s EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Endo-01 has.",
+          "savename" : "29next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Endo-02s EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Endo-02 has.",
+          "savename" : "30next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Plushtraps EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Plushtrap has.",
+          "savename" : "31next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Endoplushs EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Endoplush has.",
+          "savename" : "32next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Springtraps EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Springtrap has.",
+          "savename" : "33next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "RXQs EXP",
+          "type" : "editbox",
+          "description" : "How much EXP RXQ has.",
+          "savename" : "34next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Crying Childs EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Crying Child has.",
+          "savename" : "35next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Funtime Foxys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Funtime Foxy has.",
+          "savename" : "36next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Nightmare Fredbears EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Nightmare Fredbear has.",
+          "savename" : "37next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Nightmares EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Nightmare has.",
+          "savename" : "38next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Fredbears EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Fredbear has.",
+          "savename" : "39next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Spring Bonnies EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Spring Bonnie has.",
+          "savename" : "40next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Jack-O-Bonnies EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Jack-O-Bonnie has.",
+          "savename" : "41next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Jack-O-Chicas EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Jack-O-Chica has.",
+          "savename" : "42next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Animdudes EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Animdude has.",
+          "savename" : "43next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Mr. Chippers EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Mr. Chipper has.",
+          "savename" : "44next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Nightmare BBs EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Nightmare BB has.",
+          "savename" : "45next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Nightmarionnes EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Nightmarionne has.",
+          "savename" : "46next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Coffees EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Coffee has.",
+          "savename" : "47next",
+          "group" : "Character EXP"
+        },
+        {
+          "name" : "Purpleguys EXP",
+          "type" : "editbox",
+          "description" : "How much EXP Purpleguy has.",
+          "savename" : "48next",
+          "group" : "Character EXP"
+	},
+        {
+          "name" : "Party Slot 1",
+          "type" : "valueslider",
+          "description" : "Which Character is in Slot 1",
+          "savename" : "s1",
+	  "minimum" : "0",
+          "maximum" : "48",
+          "group" : "Character Slots"
+        },
+        {
+          "name" : "Party Slot 2",
+          "type" : "valueslider",
+          "description" : "Which Character is in Slot 2",
+          "savename" : "s2",
+	  "minimum" : "0",
+          "maximum" : "48",
+          "group" : "Character Slots"
+        },
+        {
+          "name" : "Party Slot 3",
+          "type" : "valueslider",
+          "description" : "Which Character is in Slot 3",
+          "savename" : "s3",
+	  "minimum" : "0",
+          "maximum" : "48",
+          "group" : "Character Slots"
+        },
+        {
+          "name" : "Party Slot 4",
+          "type" : "valueslider",
+          "description" : "Which Character is in Slot 4",
+          "savename" : "s4",
+	  "minimum" : "0",
+          "maximum" : "48",
+          "group" : "Character Slots"
+        },
+        {
+          "name" : "Party Slot 5",
+          "type" : "valueslider",
+          "description" : "Which Character is in Slot 5",
+          "savename" : "s5",
+	  "minimum" : "0",
+          "maximum" : "48",
+          "group" : "Character Slots"
+        },
+        {
+          "name" : "Party Slot 6",
+          "type" : "valueslider",
+          "description" : "Which Character is in Slot 6",
+          "savename" : "s6",
+	  "minimum" : "0",
+          "maximum" : "48",
+          "group" : "Character Slots"
+        },
+        {
+          "name" : "Party Slot 7",
+          "type" : "valueslider",
+          "description" : "Which Character is in Slot 7",
+          "savename" : "s7",
+	  "minimum" : "0",
+          "maximum" : "48",
+          "group" : "Character Slots"
+        },
+        {
+          "name" : "Party Slot 8",
+          "type" : "valueslider",
+          "description" : "Which Character is in Slot 8",
+          "savename" : "s8",
+	  "minimum" : "0",
+          "maximum" : "48",
+          "group" : "Character Slots"
+        },
+        {
+          "name" : "Has Gnat",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Gnat Byte",
+          "savename" : "p1",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Neon Bee",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Neon Bee Byte",
+          "savename" : "p2",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Neon Wasp",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Neon Wasp Byte",
+          "savename" : "p3",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Medpod 1",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Medpod 1 Byte",
+          "savename" : "p4",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Medpod 2",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Medpod 2 Byte",
+          "savename" : "p5",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Mega-Med",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Mega-Med Byte",
+          "savename" : "p6",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Mini-Reaper",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Mini-Reaper Byte",
+          "savename" : "p7",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Reaper",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Reaper Byte",
+          "savename" : "p8",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has X-Reaper",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the X-Reaper Byte",
+          "savename" : "p9",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Mini-FO",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Mini-FO Byte",
+          "savename" : "p10",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has UFO",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the UFO Byte",
+          "savename" : "p11",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has X-FO",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the X-FO Byte",
+          "savename" : "p12",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Block5",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Block5 Byte",
+          "savename" : "p13",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Block20",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Block20 Byte",
+          "savename" : "p14",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Block50",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Block50 Byte",
+          "savename" : "p15",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has Pop-Pop",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Pop-Pop Byte",
+          "savename" : "p16",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has BOOM",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the BOOM Byte",
+          "savename" : "p17",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has KABOOM",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the KABOOM Byte",
+          "savename" : "p18",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has BossDrain01",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the BossDrain01 Byte",
+          "savename" : "p19",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has BossDrain02",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the BossDrain02 Byte",
+          "savename" : "p20",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Has BossDrain-X",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the BossDrain-X Byte",
+          "savename" : "p21",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Bytes"
+        },
+        {
+          "name" : "Byte Slot 1",
+  	  "type" : "valueslider",
+          "description" : "Which Byte is in Slot 1.",
+          "savename" : "active1b",
+	  "minimum" : "0",
+	  "maximum" : "21",
+          "group" : "Byte Slots"
+        },
+        {
+          "name" : "Byte Slot 2",
+  	  "type" : "valueslider",
+          "description" : "Which Byte is in Slot 2.",
+          "savename" : "active2b",
+	  "minimum" : "0",
+	  "maximum" : "21",
+          "group" : "Byte Slots"
+        },
+        {
+          "name" : "Byte Slot 3",
+  	  "type" : "valueslider",
+          "description" : "Which Byte is in Slot 3.",
+          "savename" : "active3b",
+	  "minimum" : "0",
+	  "maximum" : "21",
+          "group" : "Byte Slots"
+        },
+        {
+          "name" : "Byte Slot 4",
+   	  "type" : "valueslider",
+          "description" : "Which Byte is in Slot 4.",
+          "savename" : "active4b",
+	  "minimum" : "0",
+	  "maximum" : "21",
+          "group" : "Byte Slots"
+        },
+        {
+          "name" : "Has Headstart: Defense",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Headstart: Defense Chip",
+          "savename" : "c1",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Headstart: Strength",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Headstart: Strength Chip",
+          "savename" : "c2",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Headstart: Speed",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Headstart: Speed Chip",
+          "savename" : "c3",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Evercomet: Weak",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Evercomet: Weak Chip",
+          "savename" : "c4",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Quickstart Party",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Quickstart Party Chip",
+          "savename" : "c5",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Block: Jumpscare",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Block: Jumpscare Chip",
+          "savename" : "c6",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Run: Luck",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Run: Luck Chip",
+          "savename" : "c7",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Endless: Defense",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Endless: Defense Chip",
+          "savename" : "c8",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Endless: Strength",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Endless: Strength Chip",
+          "savename" : "c9",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Endless: Speed",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Endless: Speed Chip",
+          "savename" : "c10",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Evercomet: Strong",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Evercomet: Strong Chip",
+          "savename" : "c11",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Auto: Giftboxes",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Auto: Giftboxes Chip",
+          "savename" : "c12",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Auto: Regen",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Auto: Regen Chip",
+          "savename" : "c13",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Find: Characters",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Find: Characters Chip",
+          "savename" : "c14",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Curse: Status",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Curse: Status Chip",
+          "savename" : "c15",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Freddle: Fury",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Freddle: Fury Chip",
+          "savename" : "c16",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Auto: Shield",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Auto: Shield Chip",
+          "savename" : "c17",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Auto: Mimic",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Auto: Mimic Chip",
+          "savename" : "c18",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Counter: Bite",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Counter: Bite Chip",
+          "savename" : "c19",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Pizza: Fury",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Pizza: Fury Chip",
+          "savename" : "c20",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Has Block: Unscrew",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Block: Unscrew Chip",
+          "savename" : "c21",
+	  "offval" : "0",
+          "onval" : "1",
+          "group" : "Chips"
+        },
+        {
+          "name" : "Chip Slot 1",
+  	  "type" : "valueslider",
+          "description" : "Which Chip is in Slot 1.",
+          "savename" : "active1",
+	  "minimum" : "0",
+	  "maximum" : "21",
+          "group" : "Chip Slots"
+        },
+        {
+          "name" : "Chip Slot 2",
+   	  "type" : "valueslider",
+          "description" : "Which Chip is in Slot 2.",
+          "savename" : "active2",
+	  "minimum" : "0",
+	  "maximum" : "21",
+          "group" : "Chip Slots"
+        },
+        {
+          "name" : "Chip Slot 3",
+   	  "type" : "valueslider",
+          "description" : "Which Chip is in Slot 3.",
+          "savename" : "active3",
+	  "minimum" : "0",
+	  "maximum" : "21",
+          "group" : "Chip Slots"
+        },
+        {
+          "name" : "Chip Slot 4",
+   	  "type" : "valueslider",
+          "description" : "Which Chip is in Slot 4.",
+          "savename" : "active4",
+	  "minimum" : "0",
+	  "maximum" : "21",
+          "group" : "Chip Slots"
+        }
+    ]
+}

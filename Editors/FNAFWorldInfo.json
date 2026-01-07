@@ -1,0 +1,196 @@
+{
+    "name" : "FNAF World Info",
+    "link" : "https://gamejolt.com/games/fnaf-world/124921",
+    "version" : "1.24",
+    "author" : "@Sarahdabnui",
+    "filepath" : "[MMF]\\info",
+    "defaultsavegroup" : "info",
+    "values" :
+    [
+        {
+          "name" : "First Cutscene",
+          "type" : "checkbox",
+          "description" : "Whether or not to play the first cutscene on bootup",
+          "savename" : "first",
+	  "offval" : "0",
+          "onval" : "1"
+        },
+        {
+          "name" : "Game Mode",
+          "type" : "valueslider",
+          "description" : "Which game mode the save is in. (1 for adventure, 2 for fixed party.)",
+          "savename" : "mode1",
+	  "minimum" : "0",
+	  "maximum" : "2",
+	  "group" : "Save 1"
+        },
+        {
+          "name" : "Difficulty",
+          "type" : "valueslider",
+          "description" : "How difficult the game is. (1 for normal, 2 for hard.",
+          "savename" : "diff1",
+	  "minimum" : "0",
+	  "maximum" : "2",
+	  "group" : "Save 1"
+        },
+        {
+          "name" : "Hours Played",
+          "type" : "editbox",
+          "description" : "How many hours you've played.",
+          "savename" : "hour1",
+	  "group" : "Save 1"
+        },
+        {
+          "name" : "Minutes Played",
+          "type" : "editbox",
+          "description" : "How many minutes you've played.",
+          "savename" : "min1",
+	  "group" : "Save 1"
+        },
+        {
+          "name" : "Game Mode",
+          "type" : "valueslider",
+          "description" : "Which game mode the save is in. (1 for adventure, 2 for fixed party.)",
+          "savename" : "mode2",
+	  "minimum" : "0",
+	  "maximum" : "2",
+	  "group" : "Save 2"
+        },
+        {
+          "name" : "Difficulty",
+          "type" : "valueslider",
+          "description" : "How difficult the game is. (1 for normal, 2 for hard.",
+          "savename" : "diff2",
+	  "minimum" : "0",
+	  "maximum" : "2",
+	  "group" : "Save 2"
+        },
+        {
+          "name" : "Hours Played",
+          "type" : "editbox",
+          "description" : "How many hours you've played.",
+          "savename" : "hour2",
+	  "group" : "Save 2"
+        },
+        {
+          "name" : "Minutes Played",
+          "type" : "editbox",
+          "description" : "How many minutes you've played.",
+          "savename" : "min2",
+	  "group" : "Save 2"
+        },
+        {
+          "name" : "Game Mode",
+          "type" : "valueslider",
+          "description" : "Which game mode the save is in. (1 for adventure, 2 for fixed party.)",
+          "savename" : "mode3",
+	  "minimum" : "0",
+	  "maximum" : "2",
+	  "group" : "Save 3"
+        },
+        {
+          "name" : "Difficulty",
+          "type" : "valueslider",
+          "description" : "How difficult the game is. (1 for normal, 2 for hard.",
+          "savename" : "diff3",
+	  "minimum" : "0",
+	  "maximum" : "2",
+	  "group" : "Save 3"
+        },
+        {
+          "name" : "Hours Played",
+          "type" : "editbox",
+          "description" : "How many hours you've played.",
+          "savename" : "hour3",
+	  "group" : "Save 3"
+        },
+        {
+          "name" : "Minutes Played",
+          "type" : "editbox",
+          "description" : "How many minutes you've played.",
+          "savename" : "min3",
+	  "group" : "Save 3"
+        },
+        {
+          "name" : "Security Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Security Trophy.",
+          "savename" : "beatgame1",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        },
+        {
+          "name" : "Animdude Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Animdude Trophy.",
+          "savename" : "beatgame2",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        },
+        {
+          "name" : "Chippers Revenge Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Chippers Revenge Trophy.",
+          "savename" : "beatgame3",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        },
+        {
+          "name" : "4th Layer Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the 4th Layer Trophy.",
+          "savename" : "beatgame4",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        },
+        {
+          "name" : "Clock Ending Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Clock Ending Trophy.",
+          "savename" : "beatgame5",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        },
+        {
+          "name" : "Universe End Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Universe End Trophy.",
+          "savename" : "beatgame6",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        },
+        {
+          "name" : "Chicas Magic Rainbow Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Chicas Magic Rainbow Trophy.",
+          "savename" : "beatgame7",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        },
+        {
+          "name" : "Pearl Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Pearl Trophy.",
+          "savename" : "gotpearl",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        },
+        {
+          "name" : "Fan Trophy",
+          "type" : "checkbox",
+          "description" : "Whether or not you have the Fan Trophy.",
+          "savename" : "all",
+	  "offval" : "0",
+	  "onval" : "1",
+	  "group" : "Trophies"
+        }
+    ]
+}
